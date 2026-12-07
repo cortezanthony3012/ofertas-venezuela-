@@ -1,0 +1,16 @@
+{
+  "name": "Ofertas Venezuela",
+  "short_name": "Ofertas",
+  "description": "Ofertas de supermercados, farmacias y panaderías cerca de ti.",
+  "lang": "es-VE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6F0",
+  "theme_color": "#C2410C",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
